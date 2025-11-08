@@ -1,0 +1,145 @@
+/* ====== Page Setup ====== */
+body {
+  background-color: #f4f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+/* ====== Main Container ====== */
+.task-manager {
+  width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 30px 25px 35px;
+  text-align: center;
+  
+}
+
+/* ====== Heading ====== */
+.task-manager h1 {
+  font-size: 26px;
+  color: #2b2b2b;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ====== Add Task Section ====== */
+.add-task-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.add-task-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.add-task-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.add-task-btn {
+  margin-left: 10px;
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.add-task-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* ====== Task List ====== */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Each Task Item */
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f9fb;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.task-list li:hover {
+  background-color: #eaf2ff;
+ 
+}
+
+.task-list li span {
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+   
+
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* ====== Delete Button ====== */
+.delete {
+  color: #ff4d4d;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.delete:hover {
+  color: #d11a2a;
+}
+
+/* ====== Task Count ====== */
+.task-manager p {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #555;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ====== Scrollbar Styling ====== */
+.task-list::-webkit-scrollbar {
+  width: 6px;
+  
+}
+
+.task-list::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 123, 255, 0.4);
+  border-radius: 4px;
+}
